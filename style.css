@@ -1,0 +1,31 @@
+:root{
+    --primary-color: #eb7fc2;
+    --secondary-color: #e06262;
+    --background-color: #83ffcf;
+    --text-color: #64e94a;
+    
+}
+
+.bg-primary-color{
+    background-color: var(--primary-color);
+}
+
+.text-secondary{
+    color: var(--secondary-color) !important;
+}
+
+.pink{
+    color:#f09eb7;
+
+}
+.biru{
+    color:#87e3ff;
+}
+
+.pink{
+    color:#ffbfe7
+}
+
+.background-color{
+    background-color: #43e6a7;
+}
